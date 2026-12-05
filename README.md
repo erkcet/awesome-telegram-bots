@@ -108,6 +108,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 
 - [grammY Runner](https://github.com/grammyjs/runner) - Scale grammY bots with concurrent update processing.
 - [Cloudflare Workers Telegram Bot](https://github.com/cvzi/telegram-bot-cloudflare) - Run bots on Cloudflare Workers (free tier friendly).
+- [Telegram Bot Monetization](https://github.com/mgram-web/telegram-bot-monetization) - Python template for aiogram 3 that earns from sponsor force-subscribe tasks and Reply Ads.
 
 ## Mini Apps (Web Apps)
 
