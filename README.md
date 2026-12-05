@@ -108,6 +108,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 
 - [grammY Runner](https://github.com/grammyjs/runner) - Scale grammY bots with concurrent update processing.
 - [Cloudflare Workers Telegram Bot](https://github.com/cvzi/telegram-bot-cloudflare) - Run bots on Cloudflare Workers (free tier friendly).
+- [Telegram AI Bot Lite](https://github.com/nimaai1528/telegram-ai-bot-lite) - Zero-dependency Netlify Functions AI bot: Gemini with automatic Groq fallback.
 
 ## Mini Apps (Web Apps)
 
