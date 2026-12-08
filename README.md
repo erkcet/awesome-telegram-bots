@@ -140,6 +140,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [Stripe Provider](https://core.telegram.org/bots/payments#supported-payment-providers) - Accept credit card payments via Stripe.
 - [TON Connect](https://docs.ton.org/develop/dapps/ton-connect/overview) - Connect TON wallets to your bot for crypto payments.
 - [MyStars FaaS](https://mystars.tg/docs) - Buy Telegram Stars & Premium for any @username via API, paid in GRAM or USDT on TON.
+- [IMBA Wallet](https://t.me/imbawallet_bot) - Telegram Mini App & Ed25519 API/MCP (`https://api-docs.imbawallet.com`) for instant virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs (150+ countries), and ~20,000 gift cards funded in USDT (TRC-20/TON), TON, or BTC.
 - [Gategram](https://gategram.app) - Open-source Telegram Mini App for selling digital content with Stars payments and instant delivery.
 
 ## Media & File Bots
