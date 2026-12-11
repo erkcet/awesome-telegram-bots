@@ -162,6 +162,8 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 
 ## Utility Bots
 
+- [DriftGuard Radar](https://github.com/driftwork-dev/driftguard-radar) (`@DriftGuardRadarBot`) - Open-source Solana pre-swap safety scanner, whale concentration checker & trending pool bot with Telegram Stars and on-chain SOL/USDC billing.
+- [Channel Lead Radar](https://github.com/driftwork-dev/channel-lead-radar) (`@ChannelLeadRadarBot`) - 24/7 keyword & lead alert bot monitoring public Telegram channels and Hacker News with Telegram Stars and SOL/USDC support.
 - [@RateStickerBot](https://t.me/RateStickerBot) - Rate and discover stickers.
 - [@Shieldy](https://t.me/shieldy_bot) - CAPTCHAs for group entry (anti-spam).
 - [@ControllerBot](https://t.me/ControllerBot) - Schedule and manage channel posts.
