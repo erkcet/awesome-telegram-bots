@@ -181,6 +181,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [LangChain Telegram Bot](https://github.com/langchain-ai/langchain) - Build conversational AI bots with LangChain.
 - [AskePub](https://github.com/GeiserX/AskePub) - Telegram bot that uses GPT-4o to generate AI study notes from ePub books.
 - [Untether](https://github.com/littlebearapps/untether) - Self-hosted Telegram bridge for running AI coding agents remotely.
+- [Fils](https://fils.io) - Self-hosted Claude Code agent in your Telegram with a separate agent per topic, memory on your server and scheduled jobs; paid source code ($49 one-time), free demo at [@fils_demo_bot](https://t.me/fils_demo_bot).
 
 ## Developer Tools
 
