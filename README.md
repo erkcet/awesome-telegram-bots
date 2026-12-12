@@ -193,7 +193,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 ## Tutorials & Guides
 
 - [From BotFather to Hello World (Python)](https://core.telegram.org/bots/tutorial) - Official beginner tutorial.
-- [grammY Guide](https://grammy.dev/guide/) - Comprehensive guide for building bots (TypeScript/JS).
+- [grammY Guide](https://grammy.dev/guide/) - Comprehensive guide for building bots with grammY (TypeScript/JS).
 - [aiogram 3.x Documentation](https://docs.aiogram.dev/en/latest/) - Full docs for the aiogram Python framework.
 - [Webhook vs Long Polling](https://core.telegram.org/bots/webhooks) - Official comparison and setup guide.
 - [Deploy Telegram Bot to AWS Lambda](https://aws.amazon.com/blogs/compute/) - Serverless deployment walkthrough.
@@ -202,7 +202,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 
 - [@BotTalk](https://t.me/bottalk) - English-speaking bot developer community.
 - [Telegram Bot Developers (Reddit)](https://www.reddit.com/r/TelegramBots/) - Reddit community for bot developers.
-- [grammY Chat](https://t.me/grammyjs) - International community for grammY users.
+- [grammY Chat](https://t.me/grammyjs) - grammY framework community.
 - [python-telegram-bot Chat](https://t.me/pythontelegrambotgroup) - Community group for python-telegram-bot users.
 - [aiogram Chat](https://t.me/aiogram) - International community for aiogram users.
 - [Telegraf Discussions](https://github.com/telegraf/telegraf/discussions) - Community forum for Telegraf users.
