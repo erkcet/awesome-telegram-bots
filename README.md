@@ -132,6 +132,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [@wiki](https://t.me/wiki) - Search Wikipedia inline.
 - [@sticker](https://t.me/sticker) - Find stickers inline.
 - [@vote](https://t.me/vote) - Create polls inline.
+- [@cleanindex_bot](https://t.me/cleanindex_bot) - Search verified public Telegram groups and channels (EN/ZH/RU) inline, backed by [incidere/clean-telegram-index](https://github.com/incidere/clean-telegram-index).
 
 ## Payments & Commerce
 
@@ -159,6 +160,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [Combot](https://combot.org/) - Analytics and moderation for Telegram groups.
 - [Group Butler](https://github.com/group-butler/GroupButler) - Open source Lua-based group management bot.
 - [OmniGest](https://t.me/OmniGest_bot) - Free all-in-one group management bot with anti-spam, captcha, AI moderation, and custom commands.
+- [SieveGuard](https://github.com/incidere/sieveguard) - Open-source pure-Zig Telegram anti-spam guard bot (`@sieveguard_bot`) with distorted PNG captcha, join-request DM verification, CAS banlist, channel impersonator killer, and GitHub URL whitelist.
 
 ## Utility Bots
 
