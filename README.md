@@ -108,6 +108,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 
 - [grammY Runner](https://github.com/grammyjs/runner) - Scale grammY bots with concurrent update processing.
 - [Cloudflare Workers Telegram Bot](https://github.com/cvzi/telegram-bot-cloudflare) - Run bots on Cloudflare Workers (free tier friendly).
+- [Telegram Business Bot Starter Kit](https://github.com/UditSahu/telegram-business-bot-starter) - Python and SQLite starter for opt-in enquiries, conversation recovery, and duplicate-safe intake.
 
 ## Mini Apps (Web Apps)
 
