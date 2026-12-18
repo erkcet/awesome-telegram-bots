@@ -196,6 +196,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [aiogram 3.x Documentation](https://docs.aiogram.dev/en/latest/) - Full docs for the aiogram Python framework.
 - [Webhook vs Long Polling](https://core.telegram.org/bots/webhooks) - Official comparison and setup guide.
 - [Deploy Telegram Bot to AWS Lambda](https://aws.amazon.com/blogs/compute/) - Serverless deployment walkthrough.
+- [Deploy a Telegram Bot for Free with Claude Code](https://vbtnl.com/blog/how-to/deploy-telegram-bot-free-claude-code) - Python webhook bot with a secret token, built and hosted by an AI agent.
 
 ## Community
 
