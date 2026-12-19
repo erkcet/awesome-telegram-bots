@@ -113,6 +113,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 
 - [Telegram Mini Apps Documentation](https://core.telegram.org/bots/webapps) - Official docs for building Mini Apps.
 - [Mini Apps SDK](https://github.com/Telegram-Mini-Apps/telegram-apps) - Official SDK and utilities for Telegram Mini Apps.
+- [EveryInfra API Pricing & Radar Mini App](https://tg.apipricingindex.com/?ref=c3-dir-erkcet-b1) - Compare USD pricing across 121 social/search APIs and check live status for 72 scraping vendors inside Telegram.
 
 ## Bot Hosting & Deployment
 
@@ -132,6 +133,8 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [@wiki](https://t.me/wiki) - Search Wikipedia inline.
 - [@sticker](https://t.me/sticker) - Find stickers inline.
 - [@vote](https://t.me/vote) - Create polls inline.
+- [@ApiPriceBot](https://t.me/ApiPriceBot?start=c3-dir-erkcet-b1) - Compare USD TCO and per-call rates across 121 social, search, and scraping APIs inline.
+- [@ApiOutageBot](https://t.me/ApiOutageBot?start=c3-dir-erkcet-b1) - Check live status and Python failover snippets for 72 scraping/search APIs inline.
 
 ## Payments & Commerce
 
@@ -174,6 +177,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [@ozvuchka_free_bot](https://t.me/ozvuchka_free_bot) - Free Russian text-to-speech: turns text into a voice message with lifelike AI voices, no limits, no ads.
 - [Weight Goal Bot](https://github.com/IgorShadurin/weight-telegram-bot) - Open-source bot for photo-backed weight goals, reminders, and progress charts.
 - [@Junction Bot](https://t.me/junction_bot) - Automates channel broadcasts, content aggregation, AI digests, and message copying.
+- [@SocialJsonBot](https://t.me/SocialJsonBot?start=c3-dir-erkcet-b1) - Paste a TikTok, Instagram, or Xiaohongshu link to inspect live JSON response keys and cost per call.
 
 ## AI & LLM Bots
 
