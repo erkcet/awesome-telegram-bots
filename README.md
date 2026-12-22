@@ -123,6 +123,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [PythonAnywhere](https://www.pythonanywhere.com/) - Free tier for Python bots (webhook mode only).
 - [Self-hosted with PM2](https://pm2.keymetrics.io/) - Process manager for Node.js bots on your own server.
 - [Self-hosted with systemd](https://www.freedesktop.org/software/systemd/man/systemd.service.html) - Run bots as Linux services.
+- [Deployka](https://deployka.dev/en/telegram-bot-hosting) - Managed bot hosting from a ZIP or GitHub repo, free for up to 30 days, then from $1.09 per month.
 
 ## Inline Bots
 
