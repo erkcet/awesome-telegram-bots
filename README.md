@@ -132,6 +132,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [@wiki](https://t.me/wiki) - Search Wikipedia inline.
 - [@sticker](https://t.me/sticker) - Find stickers inline.
 - [@vote](https://t.me/vote) - Create polls inline.
+- [Xiasousou @xiasousouBot](https://t.me/xiasousouBot) - Free Chinese Telegram search for public groups, channels, videos, music and news, with inline search.
 
 ## Payments & Commerce
 
