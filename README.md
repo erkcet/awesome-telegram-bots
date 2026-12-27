@@ -159,6 +159,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [Combot](https://combot.org/) - Analytics and moderation for Telegram groups.
 - [Group Butler](https://github.com/group-butler/GroupButler) - Open source Lua-based group management bot.
 - [OmniGest](https://t.me/OmniGest_bot) - Free all-in-one group management bot with anti-spam, captcha, AI moderation, and custom commands.
+- [Sunflower Stats](https://t.me/SunStatsApp) - Free group analytics bot & Mini App with charts, 7x24 heatmaps, streaks, custom backgrounds, and inactive cleanup.
 
 ## Utility Bots
 
