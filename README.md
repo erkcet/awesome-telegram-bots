@@ -113,6 +113,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 
 - [Telegram Mini Apps Documentation](https://core.telegram.org/bots/webapps) - Official docs for building Mini Apps.
 - [Mini Apps SDK](https://github.com/Telegram-Mini-Apps/telegram-apps) - Official SDK and utilities for Telegram Mini Apps.
+- [MiniApp-RTL](https://github.com/vpscrypt/miniapp-rtl) - RTL-first Mini Apps toolkit with Persian/Arabic digits, Jalali dates, bidi-safe text and contrast-safe themes.
 
 ## Bot Hosting & Deployment
 
