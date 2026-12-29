@@ -103,6 +103,8 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [Swift — telegram-vapor-bot](https://github.com/nerzh/telegram-vapor-bot) - Telegram bot framework for Swift Vapor.
 - [Scala — telegramium](https://github.com/apimorphism/telegramium) - Pure functional Telegram Bot API for Scala.
 - [Haskell — telegram-bot-simple](https://github.com/fizruk/telegram-bot-simple) - Easy-to-use Haskell library.
+- [Blood — bloodgram](https://github.com/BlindMaster24/bloodgram) - Typed Telegram Bot API 10.5 framework for Blood with dispatcher, FSM, polling and webhooks.
+- [Blood — bloodmt](https://github.com/BlindMaster24/bloodmt) - MTProto 2.0 client framework for Blood with TL codecs, cryptography, authentication and updates.
 
 ## Frameworks & Boilerplates
 
