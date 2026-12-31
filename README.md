@@ -174,7 +174,7 @@ The Telegram Bot ecosystem has evolved massively — Bot API 10.x, Mini Apps, pa
 - [@ozvuchka_free_bot](https://t.me/ozvuchka_free_bot) - Free Russian text-to-speech: turns text into a voice message with lifelike AI voices, no limits, no ads.
 - [Weight Goal Bot](https://github.com/IgorShadurin/weight-telegram-bot) - Open-source bot for photo-backed weight goals, reminders, and progress charts.
 - [@Junction Bot](https://t.me/junction_bot) - Automates channel broadcasts, content aggregation, AI digests, and message copying.
-- [@NolDeSim_bot](https://t.me/NolDeSim_bot) - Buy travel eSIM data plans for 190+ countries with no ID or account, paid with Telegram Stars or crypto, with the QR code delivered in the chat.
+- [@NolDeSim_bot](https://t.me/NolDeSim_bot) - Travel eSIM data plans for 190+ countries, no ID or account, paid with Telegram Stars or crypto.
 
 ## AI & LLM Bots
 
